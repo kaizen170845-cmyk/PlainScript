@@ -1,0 +1,30 @@
+Note, this program demonstrates PlainScript.
+Create variable name with value John.
+Create variable age with value 19.
+Show Welcome.
+Show name.
+If name is equal to John,
+Show Access granted.
+Otherwise,
+Show Access denied.
+End condition.
+Define function greet.
+Show Nice to meet you.
+End function.
+Call greet.
+Define function welcome using person.
+Show Welcome person.
+End function.
+Call welcome using John.
+Define function add using first and second.
+Return first plus second.
+End function.
+Store result of add using 5 and 7 in answer.
+Show answer.
+Create list fruits.
+Add Apple to fruits.
+Add Banana to fruits.
+Show fruits.
+Repeat 3 times,
+Show Hello.
+End repeat.
